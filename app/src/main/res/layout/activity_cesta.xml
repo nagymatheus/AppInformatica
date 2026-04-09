@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tituloCesta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Minha Cesta"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#2196F3"
+        android:textColor="@android:color/white" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerCesta"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/tituloCesta"
+        android:layout_above="@id/layoutBotoes" />
+
+    <TextView
+        android:id="@+id/txtCestaVazia"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nenhum item adicionado!"
+        android:textSize="18sp"
+        android:textColor="#888888"
+        android:layout_centerInParent="true"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/layoutBotoes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignParentBottom="true"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnFinalizar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Finalizar Compra"
+            android:backgroundTint="#4CAF50"
+            android:textColor="@android:color/white" />
+
+        <Button
+            android:id="@+id/btnContinuarComprando"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Continuar Comprando"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#757575"
+            android:textColor="@android:color/white" />
+    </LinearLayout>
+
+</RelativeLayout>

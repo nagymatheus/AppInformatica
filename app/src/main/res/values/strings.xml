@@ -1,0 +1,9 @@
+<resources>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="app_name">App Informatica</string>
+    <string name="desc_imagem">Imagem do produto</string>
+    <string name="btn_adicionar">Adicionar</string>
+    <string name="btn_remover">Remover</string>
+
+</resources>
